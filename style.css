@@ -1,0 +1,100 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 10px;
+  background: #222;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: top 0.3s;
+}
+.skip-link:focus {
+  top: 10px;
+}
+
+/* Header and Nav */
+header {
+  background-color: #2b3a67;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffeb3b;
+  transform: scale(1.1);
+}
+
+/* Images - Box Model */
+img {
+  border: 3px solid #ccc;
+  padding: 8px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+  border-color: #2b3a67;
+}
+
+/* Flexbox Example */
+.about-flex {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* Grid Example */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+/* nth-child Example */
+.image-grid img:nth-child(odd) {
+  border-radius: 50px;
+}
+
+/* Section Styling */
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background-color: #2b3a67;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
